@@ -1,2 +1,3 @@
-# pavan-vr-web
-Vr experience in mobile 
+# SK Vision
+
+Phone mixed reality in the browser: camera passthrough, MediaPipe hand tracking, floating YouTube screen.
